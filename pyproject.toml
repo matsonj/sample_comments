@@ -1,0 +1,18 @@
+[project]
+name = "sample-comments"
+version = "0.1.0"
+description = "Generate and apply AI-powered table/column comments for DuckDB/MotherDuck databases"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb==1.4.1",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+generate-comments = "generate_comments:cli"
+
+[tool.uv]
+package = true

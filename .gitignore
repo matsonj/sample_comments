@@ -1,0 +1,5 @@
+*.db
+.env
+output/
+__pycache__/
+*.egg-info/
